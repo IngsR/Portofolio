@@ -18,3 +18,4 @@ export function useTranslations() {
   const locale = useContext(I18nContext);
   return { locale, dictionary: getDictionary(locale) };
 }
+
